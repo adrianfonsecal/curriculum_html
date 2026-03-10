@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Adrian Fonseca | Portfolio</title>
+    <style>
+        :root {
+            --bg-color: #0f172a;
+            --surface-color: #1e293b;
+            --primary-color: #38bdf8;
+            --text-main: #f8fafc;
+            --text-muted: #94a3b8;
+            --font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: var(--font-family);
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            line-height: 1.6;
+        }
+
+        header {
+            text-align: center;
+            padding: 100px 20px 60px;
+            background: linear-gradient(180deg, #020617 0%, var(--bg-color) 100%);
+        }
+
+        h1 {
+            font-size: 3rem;
+            margin-bottom: 10px;
+            letter-spacing: -1px;
+        }
+
+        h2 {
+            color: var(--primary-color);
+            font-weight: 400;
+            font-size: 1.5rem;
+            margin-bottom: 20px;
+        }
+
+        .contact-info {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            flex-wrap: wrap;
+            color: var(--text-muted);
+            font-size: 0.9rem;
+        }
+
+        .contact-info a {
+            color: var(--primary-color);
+            text-decoration: none;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        section {
+            padding: 60px 0;
+            opacity: 0;
+            transform: translateY(20px);
+            transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+        }
+
+        section.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .section-title {
+            font-size: 2rem;
+            margin-bottom: 30px;
+            border-bottom: 2px solid var(--surface-color);
+            padding-bottom: 10px;
+        }
+
+        .card {
+            background-color: var(--surface-color);
+            border-radius: 8px;
+            padding: 25px;
+            margin-bottom: 20px;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+        }
+
+        .job-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            margin-bottom: 15px;
+            flex-wrap: wrap;
+        }
+
+        .job-title {
+            font-size: 1.2rem;
+            color: var(--primary-color);
+            font-weight: 600;
+        }
+
+        .job-company {
+            font-style: italic;
+            color: var(--text-muted);
+        }
+
+        ul.duties {
+            list-style-position: outside;
+            margin-left: 20px;
+            color: var(--text-muted);
+        }
+
+        ul.duties li {
+            margin-bottom: 10px;
+        }
+
+        .skills-grid {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        .skill-tag {
+            background-color: rgba(56, 189, 248, 0.1);
+            color: var(--primary-color);
+            padding: 8px 15px;
+            border-radius: 20px;
+            font-size: 0.9rem;
+            border: 1px solid rgba(56, 189, 248, 0.2);
+        }
+
+        .citation {
+            font-size: 0.75rem;
+            color: #475569;
+            user-select: none;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Adrian Fonseca <span class="citation">[cite: 1]</span></h1>
+        <h2>Software Engineer | Solutions Architect <span class="citation">[cite: 1]</span></h2>
+        <div class="contact-info">
+            <span>Mérida, México. <span class="citation">[cite: 2]</span></span>
+            <span>|</span>
+            <span><a href="mailto:adrianfonsecaloria@gmail.com">adrianfonsecaloria@gmail.com</a> <span
+                    class="citation">[cite: 2]</span></span>
+            <span>|</span>
+            <span>+52 (999) 996 71 68 <span class="citation">[cite: 2]</span></span>
+            <span>|</span>
+            <span><a href="https://linkedin.com/adrianfonsecal" target="_blank">linkedin.com/adrianfonsecal</a> <span
+                    class="citation">[cite: 2]</span></span>
+        </div>
+    </header>
+
+    <div class="container">
+        <section id="about" class="fade-in">
+            <h3 class="section-title">Professional Summary <span class="citation">[cite: 3]</span></h3>
+            <p>Senior Software Engineer & Solutions Architect with 5+ years of experience designing scalable enterprise
+                systems, automating complex business workflows, and integrating disparate technologies. <span
+                    class="citation">[cite: 4]</span> Expert in Python, API design, and Cloud Infrastructure (AWS), with
+                a proven track record of delivering over 100+ custom solutions for global enterprises. <span
+                    class="citation">[cite: 5]</span> Adept at bridging the gap between technical execution and business
+                requirements, combining hands-on full-stack development skills with high-level architectural strategy to
+                minimize operational friction and maximize system reliability. <span class="citation">[cite: 6]</span>
+            </p>
+        </section>
+
+        <section id="experience" class="fade-in">
+            <h3 class="section-title">Job Experience <span class="citation">[cite: 7]</span></h3>
+
+            <div class="card">
+                <div class="job-header">
+                    <span class="job-title">Professional Services Engineer <span class="citation">[cite:
+                            8]</span></span>
+                    <span class="job-company">Swimlane, Mérida, México. (Remote) | January 2023 – November 2025 <span
+                            class="citation">[cite: 9]</span></span>
+                </div>
+                <ul class="duties">
+                    <li>Solution Design & Architecture: Architected and implemented over 100 custom automation solutions
+                        for 30+ enterprise clients, integrating diverse technology stacks (100+ vendors including
+                        Splunk, ServiceNow, AWS) via REST APIs and Webhooks. <span class="citation">[cite: 10]</span>
+                    </li>
+                    <li>System Migration & Cloud Strategy: Led the strategic migration of enterprise environments from
+                        legacy on-premise systems (10X) to cloud-native architectures (Turbine), ensuring data
+                        integrity, operational continuity, and system scalability. <span class="citation">[cite:
+                            11]</span></li>
+                    <li>Backend Engineering & Automation: Developed robust Python scripts and data processing pipelines
+                        to automate complex workflows, covering 90% of client use cases and significantly reducing
+                        manual operational overhead. <span class="citation">[cite: 12]</span></li>
+                    <li>Data Visualization & Analytics: Engineered custom dashboards and metrics utilizing Python
+                        (MatPlotLib), GraphQL, and PostgreSQL to visualize critical KPIs, providing stakeholders with
+                        real-time insights into system performance and efficiency. <span class="citation">[cite:
+                            13]</span></li>
+                    <li>Technical Leadership: Acted as a Subject Matter Expert (SME) and mentor to 30+ junior engineers,
+                        establishing best practices for code quality, API integration, and testing protocols. <span
+                            class="citation">[cite: 14]</span></li>
+                </ul>
+            </div>
+
+            <div class="card">
+                <div class="job-header">
+                    <span class="job-title">Full Stack Developer <span class="citation">[cite: 15]</span></span>
+                    <span class="job-company">Ativar Software Development, Mérida, México. (Remote) | December 2021 –
+                        January 2023 <span class="citation">[cite: 16]</span></span>
+                </div>
+                <ul class="duties">
+                    <li>Full Stack Development: Spearheaded the end-to-end development of enterprise service platforms,
+                        architecting backend services with Python (Django) and building responsive front-end interfaces
+                        using ReactJS/NextJS and TypeScript. <span class="citation">[cite: 17]</span></li>
+                    <li>API Performance & Scalability: Designed and optimized asynchronous RESTful APIs using Django
+                        REST Framework to handle high-concurrency traffic (1000+ requests per minute), ensuring low
+                        latency and high availability. <span class="citation">[cite: 18]</span></li>
+                    <li>DevOps & Infrastructure: Implemented CI/CD pipelines and managed cloud infrastructure using AWS,
+                        Docker, and Kubernetes, fostering a culture of continuous improvement and seamless deployment.
+                        <span class="citation">[cite: 19]</span></li>
+                    <li>Database Management: Managed and optimized database schemas (MongoDB migrated to PostgreSQL),
+                        ensuring data consistency and scalability to support new business features. <span
+                            class="citation">[cite: 20]</span></li>
+                </ul>
+            </div>
+
+            <div class="card">
+                <div class="job-header">
+                    <span class="job-title">Data Services Associate <span class="citation">[cite: 21]</span></span>
+                    <span class="job-company">Boldr Impact, Mérida, México. (Remote) | January 2022 – December 2022
+                        <span class="citation">[cite: 22]</span></span>
+                </div>
+                <ul class="duties">
+                    <li>Data Processing Pipelines: Developed efficient Python scripts using Pandas to process
+                        large-scale datasets, feeding neural networks and optimizing Computer Vision models. <span
+                            class="citation">[cite: 23]</span></li>
+                    <li>Cross-Functional Collaboration: Partnered with data scientists and engineering teams to analyze
+                        model performance, providing technical feedback to refine machine learning algorithms and reduce
+                        error rates. <span class="citation">[cite: 24]</span></li>
+                </ul>
+            </div>
+
+            <div class="card">
+                <div class="job-header">
+                    <span class="job-title">Web Developer <span class="citation">[cite: 25]</span></span>
+                    <span class="job-company">Language Institute of the Américas, Mérida, México. (Remote) | October
+                        2020 – June 2021 <span class="citation">[cite: 26]</span></span>
+                </div>
+                <ul class="duties">
+                    <li>Web Architecture: Designed and built a scalable web ecosystem supporting 1,000+ monthly users,
+                        optimizing UI/UX through HTML, CSS, and JavaScript. <span class="citation">[cite: 27]</span>
+                    </li>
+                    <li>Database Optimization: Administered and scaled MySQL databases, implementing normalization
+                        strategies to ensure efficient data retrieval and system growth. <span class="citation">[cite:
+                            28]</span></li>
+                </ul>
+            </div>
+        </section>
+
+        <section id="skills" class="fade-in">
+            <h3 class="section-title">Professional Skills <span class="citation">[cite: 29]</span></h3>
+            <div class="skills-grid">
+                <span class="skill-tag">Python (Expert) <span class="citation">[cite: 30]</span></span>
+                <span class="skill-tag">TypeScript <span class="citation">[cite: 30]</span></span>
+                <span class="skill-tag">Django <span class="citation">[cite: 30]</span></span>
+                <span class="skill-tag">FastAPI <span class="citation">[cite: 30]</span></span>
+                <span class="skill-tag">REST API Design <span class="citation">[cite: 30]</span></span>
+                <span class="skill-tag">Swagger/OpenAPI <span class="citation">[cite: 30]</span></span>
+                <span class="skill-tag">PostgreSQL <span class="citation">[cite: 30]</span></span>
+                <span class="skill-tag">MongoDB <span class="citation">[cite: 30]</span></span>
+                <span class="skill-tag">Docker <span class="citation">[cite: 30]</span></span>
+                <span class="skill-tag">Kubernetes <span class="citation">[cite: 30]</span></span>
+                <span class="skill-tag">AWS <span class="citation">[cite: 30]</span></span>
+                <span class="skill-tag">Linux CLI <span class="citation">[cite: 30]</span></span>
+                <span class="skill-tag">ReactJS <span class="citation">[cite: 30]</span></span>
+                <span class="skill-tag">NodeJS <span class="citation">[cite: 30]</span></span>
+                <span class="skill-tag">Critical Thinking <span class="citation">[cite: 30]</span></span>
+                <span class="skill-tag">Agile (Jira) <span class="citation">[cite: 30]</span></span>
+            </div>
+        </section>
+
+        <section id="education" class="fade-in">
+            <h3 class="section-title">Education & Certifications <span class="citation">[cite: 31, 33]</span></h3>
+            <div class="card">
+                <div class="job-header" style="margin-bottom: 5px;">
+                    <span class="job-title">Bachelor’s in Software Engineering <span class="citation">[cite:
+                            32]</span></span>
+                    <span class="job-company">Autonomous University at Yucatán <span class="citation">[cite:
+                            32]</span></span>
+                </div>
+            </div>
+
+            <ul class="duties" style="margin-top: 20px;">
+                <li>Cisco Certified Network Associate | CCNA Introduction to Networks <span class="citation">[cite:
+                        34]</span></li>
+                <li>Swimlane | Swimlane SOAR Developer <span class="citation">[cite: 35]</span></li>
+                <li>Swimlane | Swimlane SOAR Administrator <span class="citation">[cite: 36]</span></li>
+            </ul>
+        </section>
+    </div>
+
+    <script>
+        // Simple JS for scroll reveal animation
+        document.addEventListener('DOMContentLoaded', () => {
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('visible');
+                    }
+                });
+            }, { threshold: 0.1 });
+
+            document.querySelectorAll('.fade-in').forEach(section => {
+                observer.observe(section);
+            });
+        });
+    </script>
+</body>
+
+</html>
